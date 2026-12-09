@@ -29,14 +29,7 @@ The official submission leaderboards can be found at the following links:
 
 ## Data
 
-[Test files for the ASR task are available here.](http://turing.iimas.unam.mx/americasnlp/TestInputs/download_test.html)
-
-### Downloading
-The data for the competition can be found [here](https://rcweb.dartmouth.edu/homes/f00458c/americasnlp2/). Alternatively, you can use the provided download script to automatically download the data for all languages. The script takes a single argument, which is the folder in which to download the data to:
-```
-./download_data.sh destination_folder
-```
-
+Please reach out to the workshop organizers for access to the competition data. 
 
 ### Data format
 Each language folder contains two subfolders, each corresponding to a different training split. In each subfolder, there are multiple
